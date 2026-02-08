@@ -1,0 +1,48 @@
+{
+  "name": "editvideoauto",
+  "version": "1.0.0",
+  "description": "Automatic video editor with Remotion - Generates videos from vertical images with smooth random animations",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "dev": "concurrently \"npm run dev:vite\" \"npm run dev:server\"",
+    "dev:vite": "vite",
+    "dev:server": "tsx src/server/uploadServer.ts",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "automation",
+    "instagram"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.236",
+    "@remotion/cli": "^4.0.236",
+    "@remotion/player": "^4.0.236",
+    "@remotion/renderer": "^4.0.417",
+    "@vladmandic/face-api": "^1.7.15",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.236"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^25.2.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  }
+}
